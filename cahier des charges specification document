@@ -1,0 +1,1068 @@
+🇫🇷Cahier des charges
+
+Application mobile de suivi de musculation sociale
+
+Projet : “iron”
+
+⸻
+
+1. Présentation du projet
+
+1.1 Objectif
+
+L’objectif de ce projet est de concevoir et développer une application mobile de suivi sportif dédiée à la musculation. Cette application intégrera des fonctionnalités avancées de suivi d’entraînement, un réseau social fitness, une analyse de progression détaillée, des éléments de gamification et des recommandations intelligentes.  L’ambition est de faire d’“iron” la plateforme de référence pour les pratiquants de musculation, à l’instar de Strava pour la course à pied et le cyclisme.
+
+L’application devra répondre aux exigences suivantes :
+
+* Vitesse d’exécution optimale,
+* Interface utilisateur intuitive et ergonomique,
+* Capacité à fidéliser l’utilisateur,
+* Design moderne et épuré,
+* Utilisation fluide et sans interruption pendant une séance d’entraînement.
+
+Il est important de considérer que la capacité cognitive d’un individu entre deux séries d’exercices est considérablement réduite.
+
+⸻
+
+2. Public cible
+
+2.1 Utilisateurs principaux
+
+* Pratiquants de musculation débutants,
+* Pratiquants intermédiaires,
+* Athlètes confirmés,
+* Powerlifters,
+* Bodybuilders,
+* Pratiquants de fitness,
+* Étudiants,
+* Utilisateurs de salles de sport.
+
+2.2 Tranche d’âge
+
+* Principalement âgés de 15 à 60 ans.
+
+⸻
+
+3. Plateformes
+
+3.1 Mobile
+
+Développement d’une application native pour les plateformes suivantes :
+
+* iOS
+* Android
+
+Technologies utilisées :
+
+* React Native
+* Expo
+
+3.2 Web (phase 2)
+
+* Tableau de bord web,
+* Profil utilisateur,
+* Consultation des statistiques.
+
+⸻
+
+4. Fonctionnalités principales
+
+4.1 Authentification
+
+Fonctionnalités proposées :
+
+* Inscription par email et mot de passe,
+* Connexion via Google,
+* Connexion via Apple,
+* Récupération de mot de passe,
+* Vérification de l’adresse email,
+* Suppression du compte utilisateur,
+* Gestion de la session utilisateur.
+
+Données utilisateur collectées :
+
+* Pseudo,
+* Adresse email,
+* Âge,
+* Poids,
+* Taille,
+* Sexe,
+* Objectif.
+* Expérience,
+* Photo de profil,
+* Salle d’entraînement habituelle.
+
+⸻
+
+4.2 Profil Utilisateur
+
+Affichage
+
+* Photographie,
+* Biographie,
+* Niveau d’expertise,
+* Nombre d’abonnés,
+* Nombre d’abonnements suivis,
+* Statistiques d’entraînement,
+* Records personnels,
+* Suivi de la progression,
+* Badges et distinctions,
+* Historique des séances d’entraînement.
+
+Records affichés
+
+* Développé couché,
+* Squat,
+* Soulevé de terre,
+* Développé militaire,
+* Traction lestée,
+* Records personnels spécifiques.
+
+⸻
+
+4.3 Gestion des Entraînements
+
+Création de Séance
+
+L’utilisateur a la possibilité de :
+
+* Concevoir une séance d’entraînement,
+* Sélectionner les exercices,
+* Enregistrer les séries,
+* Enregistrer les répétitions,
+* Enregistrer les charges,
+* Enregistrer le RPE (Taux d’Effort Perçu),
+* Ajouter des notes.
+
+Fonctionnalités Avancées
+
+* Supersets,
+* Dropsets,
+* Entraînement en tempo,
+* Échauffement,
+* Séries dégressives,
+* Rest-pause,
+* Séries géantes,
+* Minuterie de repos,
+* Chronomètre de séance.
+
+Historique Intelligent
+
+Pendant une séance d’entraînement :
+
+* Affichage de la dernière performance,
+* Suggestion d’augmentation de la charge,
+* Comparaison avec la séance précédente.
+
+⸻
+
+4.4 Base de Données d’Exercices
+
+Bibliothèque
+
+Chaque exercice comprend :
+
+* Nom,
+* Groupe musculaire principal,
+* Groupes musculaires secondaires,
+* Niveau de difficulté,
+* Équipement requis,
+* Instructions détaillées,
+* Animation vidéo,
+* Conseils de sécurité.
+
+Exercices Personnalisés
+
+L’utilisateur a la possibilité de :
+
+* Créer des exercices personnalisés,
+* Ajouter des vidéos ou des images,
+* Partager les exercices.
+
+⸻
+
+4.5 Flux Social
+
+Fonctionnement
+
+Le flux social est similaire à :
+
+* Instagram,
+* Strava.
+
+Publications Possibles
+
+* Séance d’entraînement terminée,
+* Record personnel battu,
+* Photographie du physique,
+* Vidéo de l’exécution d’un exercice,
+* Programme d’entraînement,
+* Objectif atteint.
+
+Interactions
+
+* Likes,
+* Commentaires,
+* Partage,
+* Repost,
+* Sauvegarde.
+
+### 4.6 Système de progression
+
+#### Statistiques
+
+* Volume hebdomadaire
+* Volume mensuel
+* Progression des charges
+* Fréquence musculaire
+* Nombre de séances
+* Temps d’entraînement
+* Progression du poids corporel
+
+#### Graphiques
+
+* Courbes de progression
+* Radar musculaire
+* Heatmap d’activité
+* Répartition musculaire
+
+### 4.7 Système de records (PR)
+
+#### Détection automatique
+
+L’application détecte automatiquement les nouveaux records personnels (PR) en matière de poids, de répétitions et de volume.
+
+#### Mise en avant
+
+* Animation spéciale
+* Partage automatique possible
+* Badge PR
+
+### 4.8 Gamification
+
+#### Système XP
+
+L’utilisateur acquiert de l’expérience en fonction des critères suivants :
+
+* Nombre de séances
+* Régularité
+* Objectifs atteints
+* Défis relevés
+
+#### Badges
+
+Exemples de badges :
+
+* 100 séances
+* Squat de 100 kg
+* Séries consécutives de 30 jours
+* Volume mensuel élevé
+
+#### Classements
+
+* Amis
+* Salle de sport
+* Ville
+* Pays
+* Âge
+* Catégorie de poids
+
+Les classements sont un élément motivant pour les utilisateurs, même lorsqu’ils engendrent une compétition inattendue, par exemple lors d’une séance de pectoraux.
+
+### 4.9 Défis communautaires
+
+#### Types
+
+* Volume mensuel
+* Nombre de séances
+* Record personnel collectif
+* Challenge de la salle de sport
+
+#### Récompenses
+
+* Badges
+* Trophées
+* XP
+* Skins de profil
+
+### 4.10 Clubs / équipes
+
+#### Fonctionnalités
+
+* Création de club
+* Adhésion à un club
+* Chat d’équipe
+* Classement d’équipe
+* Défis internes
+
+### 4.11 Salle de sport
+
+#### Système de la salle
+
+Chaque salle de sport dispose des fonctionnalités suivantes :
+
+* Profil
+* Fréquentation
+* Classement des membres
+* Records de la salle
+* Photos
+* Avis
+
+#### Check-in
+
+L’utilisateur peut :
+
+* Signaler sa présence
+* Identifier les amis présents
+* Publier une séance liée à la salle de sport
+
+### 4.12 Intelligence artificielle
+
+### Analyse des Performances
+
+L’intelligence artificielle est capable de :
+
+* Détecter les périodes de stagnation dans les progrès de l’utilisateur.
+* Proposer une surcharge progressive de l’entraînement.
+* Identifier les signes de fatigue et suggérer des périodes de décharge (deload).
+
+### Génération de Programmes d’Entraînement
+
+La génération de programmes d’entraînement est effectuée en fonction des critères suivants :
+
+* Objectifs spécifiques de l’utilisateur.
+* Matériel disponible.
+* Fréquence d’entraînement souhaitée.
+* Niveau de forme physique actuel.
+
+### Analyse Vidéo
+
+Les fonctionnalités futures de l’analyse vidéo incluront :
+
+* La correction des mouvements.
+* L’estimation de l’amplitude des mouvements.
+* L’analyse de la posture.
+
+### Architecture Technique
+
+#### 5.1 Frontend
+
+Technologies Utilisées :
+
+* React Native
+* TypeScript
+* Expo
+
+Caractéristiques de l’Interface Utilisateur :
+
+* Thème sombre
+* Design responsive
+* Animations fluides
+* Navigation intuitive
+
+#### 5.2 Backend
+
+Technologies Utilisées :
+
+* Supabase ou
+* Firebase
+
+Fonctionnalités du Backend :
+
+* Authentification des utilisateurs
+* Base de données
+* Stockage des médias
+* Communication en temps réel
+* Système de notifications
+* Analytics
+
+#### 5.3 Base de Données
+
+Tables Principales :
+
+* users :
+    * id
+    * pseudo
+    * email
+    * poids
+    * taille
+    * niveau
+
+* workouts :
+    * id
+    * user_id
+    * durée
+    * date
+
+* exercises :
+    * id
+    * nom
+    * muscle
+
+* sets :
+    * reps
+    * poids
+    * exercice_id
+
+* comments :
+    * contenu
+    * auteur
+
+* likes :
+    * utilisateur
+    * publication
+
+#### 5.4 Notifications
+
+Types de Notifications Push :
+
+* Rappel de séance d’entraînement
+* Nouveau follower
+* Nouveau commentaire
+* Partage de programme d’entraînement (PR) par un ami
+* Défi lancé
+
+### UX/UI
+
+Principes de Conception :
+
+* Limiter les interactions à deux clics maximum pendant une série d’exercices.
+* Utiliser des boutons de grande taille pour une meilleure accessibilité.
+* Assurer une lisibilité optimale du texte.
+* Optimiser l’utilisation à une main.
+* Intégrer des animations rapides et fluides.
+
+Style Visuel :
+
+* Palette de couleurs : noir, gris et blanc
+* Design moderne et épuré
+* Typographie épaisse et lisible
+* Ambiance fitness premium
+
+### Sécurité
+
+Obligations en Matière de Sécurité :
+
+* Chiffrement des données sensibles
+* Stockage sécurisé des données
+* Conformité au Règlement Général sur la Protection des Données (RGPD)
+* Suppression des données utilisateur à leur demande
+* Protection des API contre les accès non autorisés
+* Limitation du spam et des activités malveillantes
+
+### Performance
+
+Objectifs de Performance :
+
+* Temps de chargement inférieur à deux secondes
+* Animations fluides à 60 images par seconde (FPS)
+Fonctionnalités
+
+* Support Offline Partiel: La plateforme offre un accès limité aux fonctionnalités en mode hors ligne, permettant aux utilisateurs de continuer à interagir avec l’application même sans connexion internet.
+* Faible Consommation Batterie: L’application est optimisée pour minimiser la consommation d’énergie, assurant ainsi une autonomie prolongée de l’appareil.
+
+Modèle de Monétisation
+
+* Gratuit:
+    * Suivi basique des activités.
+    * Fonctionnalités sociales permettant l’interaction avec d’autres utilisateurs.
+    * Historique limité des activités.
+
+* Premium:
+    * Accès à des outils d’analyse avancés.
+    * Intégration d’une intelligence artificielle pour un suivi personnalisé.
+    * Accès à des programmes premium et du contenu exclusif.
+    * Historique illimité des activités.
+    * Personnalisation complète du profil utilisateur.
+
+Roadmap de Développement
+
+* V1:
+    * Mise en place du système de suivi des activités.
+    * Intégration des fonctionnalités sociales.
+    * Gestion des relations publiques (PR).
+    * Création et gestion des profils utilisateurs.
+
+* V2:
+    * Introduction des clubs d’utilisateurs.
+    * Mise en place de défis communautaires.
+    * Intégration d’une intelligence artificielle de base.
+
+* V3:
+    * Analyse vidéo des exercices.
+    * Intégration avec les montres connectées.
+    * Ajout d’un coach vocal pour l’accompagnement des utilisateurs.
+
+* V4:
+    * Déploiement d’une intelligence artificielle complète.
+    * Lancement d’une marketplace pour les coachs sportifs.
+    * Intégration avec les salles de sport.
+
+Objectif Final
+
+L’objectif ultime est de créer une plateforme sociale dédiée au fitness, un outil de suivi de la progression personnalisé, une communauté compétitive et une référence incontournable dans le domaine du fitness moderne.  Le véritable produit ne se limite pas à une simple application de musculation. Il s’agit avant tout de fidéliser les utilisateurs en les incitant à utiliser l’application quotidiennement, à l’instar des grandes plateformes numériques, mais en les encourageant à adopter un mode de vie actif et sain plutôt qu’à se perdre dans des discussions stériles.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🇺🇸 Specifications Document
+
+Mobile Social Weightlifting Tracking App
+
+Project: “iron”
+
+⸻
+
+Project Overview
+
+1.1 Objective
+
+The goal of this project is to design and develop a mobile app for weightlifting tracking. This application will include advanced workout tracking features, a fitness social network, detailed progress analysis, gamification elements, and intelligent recommendations. The ambition is to make “iron” the reference platform for weightlifting enthusiasts, similar to Strava for running and cycling.
+
+The app must meet the following requirements:
+
+Optimal execution speed,
+speed,
+Intuitive and ergonomic user interface,
+Ability to retain users,
+Modern and sleek design,
+Smooth, uninterrupted use during a workout session.
+
+It is important to consider that an individual’s cognitive capacity between workout sets is significantly reduced.
+
+⸻
+
+Target Audience
+
+2.1 Main Users
+
+Beginner weightlifters,
+Intermediate practitioners,
+Advanced athletes,
+Powerlifters,
+Bodybuilders,
+Fitness enthusiasts,
+Students,
+Gym users.
+
+2.2 Age Range
+
+Mainly between 15 and 60 years old.
+
+⸻
+
+Platforms
+
+3.1 Mobile
+
+Development of a native app for the following platforms:
+t of a native app for the following platforms:
+
+iOS
+Android
+
+Technologies used:
+
+React Native
+Expo
+
+3.2 Web (Phase 2)
+
+Web dashboard,
+User profile,
+Statistics overview.
+
+⸻
+
+Main Features
+
+4.1 Authentication
+
+Proposed features:
+
+Sign up with email and password,
+Log in via Google,
+Log in via Apple,
+Password recovery,
+Email verification,
+Account deletion,
+Session management.
+
+User data collected:
+
+Username,
+Email address,
+Age,
+Weight,
+Height,
+Gender,
+Goal,
+Experience,
+Profile picture,
+Regular gym location.
+
+⸻
+
+4.2 User Profile
+
+Display:
+
+Profile photo,
+re,
+Regular gym location.
+
+⸻
+
+4.2 User Profile
+
+Display:
+
+Profile photo,
+Biography,
+Expertise level,
+Number of followers,
+Number of following,
+Workout statistics,
+Personal records,
+Progress tracking,
+Badges and achievements,
+Workout history.
+
+Displayed records:
+
+Bench press,
+Squat,
+Deadlift,
+Overhead press,
+Weighted pull-up,
+Specific personal records.
+
+⸻
+
+4.3 Workout Management
+
+Session Creation
+
+The user can:
+
+Design a workout session,
+Select exercises,
+Log sets,
+Log reps,
+Log weights,
+Log RPE (Rate of Perceived Exertion),
+Add notes.
+
+Advanced Features:
+
+Supersets,
+Dropsets,
+Tempo training,
+Add notes.
+
+Advanced Features:
+
+Supersets,
+Dropsets,
+Tempo training,
+Warm-up,
+Pyramid sets,
+Rest-pause,
+Giant sets,
+Rest timer,
+Session stopwatch.
+
+Smart History
+
+During a workout session:
+
+Display last performance,
+Suggest weight increase,
+Compare with previous session.
+
+⸻
+
+4.4 Exercise Database
+
+Library
+
+Each exercise includes:
+
+Name,
+Primary muscle group,
+Secondary muscle groups,
+Difficulty level,
+Required equipment,
+Detailed instructions,
+Video animation,
+Safety tips.
+
+Custom Exercises
+
+Users can:
+
+Create custom exercises,
+Add videos or images,
+Share exercises.
+
+⸻
+
+4.5 Social Feed
+cises,
+Add videos or images,
+Share exercises.
+
+⸻
+
+4.5 Social Feed
+
+Operation
+
+The social feed is similar to:
+
+Instagram,
+Strava.
+
+Possible posts:
+
+Completed workout session,
+Broken personal record,
+Physique photo,
+Exercise performance video,
+Training program,
+Achieved goal.
+
+Interactions:
+
+Likes,
+Comments,
+Shares,
+Reposts,
+Saves.
+
+4.6 Progress System
+
+Statistics
+
+Weekly volume
+Monthly volume
+Load progression
+Muscle frequency
+Number of sessions
+Training time
+Bodyweight progression
+
+Charts
+
+Progress curves
+Muscle radar chart
+Activity heatmap
+Muscle distribution
+gress curves
+Muscle radar chart
+Activity heatmap
+Muscle distribution
+
+4.7 Personal Records (PR) System
+
+Automatic Detection
+
+The app automatically detects new PRs in terms of weight, reps, and volume.
+
+Highlighting
+
+Special animation
+Optional auto-share
+PR badge
+
+4.8 Gamification
+
+XP System
+
+Users gain experience based on:
+
+Number of sessions
+Consistency
+Goals achieved
+Challenges completed
+
+Badges
+
+Example badges:
+
+100 sessions
+100 kg squat
+30-day consecutive streak
+High monthly volume
+
+Leaderboards
+
+Friends
+Gym
+City
+Country
+Age
+Weight class
+
+Leaderboards motivate users, even sparking unexpected competition, for example, during chest workouts.
+unexpected competition, for example, during chest workouts.
+
+4.9 Community Challenges
+
+Types
+
+Monthly volume
+Number of sessions
+Collective personal record
+Gym challenge
+
+Rewards
+
+Badges
+Trophies
+XP
+Profile skins
+
+4.10 Clubs / Teams
+
+Features
+
+Create a club
+Join a club
+Team chat
+Team leaderboard
+Internal challenges
+
+4.11 Gym
+
+Gym System
+
+Each gym has the following features:
+
+Profile
+Attendance
+Member leaderboard
+Gym records
+Photos
+Reviews
+
+Check-in
+
+Users can:
+
+Signal their presence
+Identify friends present
+Post a session linked to the gym
+e
+Identify friends present
+Post a session linked to the gym
+
+4.12 Artificial Intelligence
+
+Performance Analysis
+
+AI can:
+
+Detect stagnation periods in user progress.
+Suggest progressive overload.
+Identify signs of fatigue and recommend deload phases.
+
+Workout Program Generation
+
+Workout programs are generated based on:
+
+User-specific goals.
+Available equipment.
+Desired training frequency.
+Current fitness level.
+
+Video Analysis
+
+Future video analysis features will include:
+
+Movement correction,
+Range of motion estimation,
+Posture analysis.
+
+Technical Architecture
+
+5.1 Frontend
+
+chnical Architecture
+
+5.1 Frontend
+
+Technologies Used:
+
+React Native
+TypeScript
+Expo
+
+User Interface Characteristics:
+
+Dark theme
+Responsive design
+Smooth animations
+Intuitive navigation
+
+5.2 Backend
+
+Technologies Used:
+
+Supabase or
+Firebase
+
+Backend Features:
+
+User authentication
+Database
+Media storage
+Real-time communication
+Notification system
+Analytics
+
+5.3 Database
+
+Main Tables:
+
+users:
+id
+username
+email
+weight
+height
+level
+workouts:
+id
+user_id
+duration
+	email
+weight
+height
+level
+workouts:
+id
+user_id
+duration
+date
+exercises:
+id
+name
+muscle
+sets:
+reps
+weight
+exercise_id
+comments:
+content
+author
+likes:
+user
+post
+
+5.4 Notifications
+
+Types of Push Notifications:
+
+Workout session reminder
+New follower
+New comment
+Friend shared PR program
+Challenge launched
+
+UX/UI
+
+Design Principles:
+
+Limit interactions to two taps max during a set.
+Use large buttons for better accessibility.
+Ensure optimal text readability.
+Optimize for one-handed use.
+Include fast, smooth animations.
+e optimal text readability.
+Optimize for one-handed use.
+Include fast, smooth animations.
+
+Visual Style:
+
+Color palette: black, gray, white
+Modern and sleek design
+Bold, readable typography
+Premium fitness ambiance
+
+Security
+
+Security Requirements:
+
+Encryption of sensitive data
+Secure data storage
+GDPR compliance
+User data deletion on request
+API protection against unauthorized access
+Spam and malicious activity mitigation
+
+Performance
+
+Performance Goals:
+
+Loading time under two seconds
+Smooth animations at 60 FPS
+Features
+
+Partial Offline Support: Limited offline functionality allows continued app use without internet.
+y allows continued app use without internet.
+Low Battery Consumption: Optimized for energy efficiency to extend device battery life.
+
+Monetization Model
+
+Free:
+Basic activity tracking
+Social features for user interaction
+Limited activity history
+Premium:
+Access to advanced analytics tools
+AI-powered personalized tracking
+Access to premium programs and exclusive content
+Unlimited activity history
+Full profile customization
+
+Development Roadmap
+
+V1:
+Activity tracking system
+Social features integration
+PR management
+User profile creation and management
+agement
+User profile creation and management
+V2:
+User clubs
+Community challenges
+Basic AI integration
+V3:
+Exercise video analysis
+Smartwatch integration
+Voice coach support
+V4:
+Full AI deployment
+Marketplace for fitness coaches
+Gym integration
+
+Final Goal
+
+The ultimate goal is to create a dedicated social fitness platform, a personalized progress tracker, a competitive community, and a leading reference in modern fitness. The true product goes beyond a simple weightlifting app. It aims to retain users by encouraging daily use, like major digital platforms, while promoting an active, healthy lifestyle rather than endless idle scrolling.
